@@ -35,6 +35,7 @@ capped at 5 to maintain interpretability.
 | 4–5 | High Risk Phishing |
 
 ## Example Output
+<img width="766" height="434" alt="Image" src="https://github.com/user-attachments/assets/fb6f89f1-9a89-4bb0-9e7d-5e3f08e326f5" />
 
 ## Iteration Log
 | Version | Change |
